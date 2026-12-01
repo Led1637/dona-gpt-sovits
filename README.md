@@ -9,7 +9,7 @@
 
 ## 下载权重
 
-使用具有本私有仓库访问权限的 GitHub 账号。安装 [Git LFS](https://git-lfs.com/) 后运行以下命令。两份权重合计约 161 MB。
+安装 [Git LFS](https://git-lfs.com/) 后运行以下命令。两份权重合计约 161 MB。
 
 ```powershell
 git lfs install
