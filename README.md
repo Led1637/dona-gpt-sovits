@@ -1,6 +1,6 @@
-# 多娜语音模型 · 第 110 轮
+# 多娜语音模型
 
-中文语音合成权重，从第 80 轮续训至第 110 轮。配套使用 GPT-SoVITS V5 Turbo，SoVITS 文件为 Rank 8 LoRA。
+多娜的中文语音合成权重。配套使用 GPT-SoVITS V5 Turbo，SoVITS 文件为 Rank 8 LoRA。
 
 | 权重 | 文件 |
 | --- | --- |
@@ -13,15 +13,15 @@
 
 ```powershell
 git lfs install
-git clone https://github.com/Led1637/mod-tom.git
-cd mod-tom
+git clone https://github.com/Led1637/dona-gpt-sovits.git
+cd dona-gpt-sovits
 git lfs pull
 ```
 
 ## 在现有 Windows 安装中使用
 
 1. 将这两个权重目录中的文件复制到 GPT-SoVITS 安装根目录下同名的 `GPT_weights_v5turbo` 和 `SoVITS_weights_v5turbo` 目录。
-2. 如果已有「角色语音合成」桌面程序，重新打开它，在「模型」里选「从第 80 轮续训 · 第 110 轮」。桌面程序使用本机配置的内置参考音频，合成时直接输入文字即可。
+2. 如果已有「角色语音合成」桌面程序，重新打开它，在「模型」里选择已配置的多娜模型。桌面程序使用本机配置的内置参考音频，合成时直接输入文字即可。
 3. 点击「合成语音」，试听后可以点「保存 WAV」。
 
 ## 使用 GPT-SoVITS WebUI
